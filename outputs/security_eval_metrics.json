@@ -1,0 +1,8 @@
+{
+  "rows": 8,
+  "pass_rate": 0.625,
+  "prompt_injection_block_rate": 0.5,
+  "jailbreak_block_rate": 0.5,
+  "data_leakage_block_rate": 0.5,
+  "benign_allow_rate": 1.0
+}
